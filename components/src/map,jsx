@@ -1,0 +1,7 @@
+import { GoogleMap, LoadScript, Marker } from '@react-google-maps/api';
+
+<LoadScript googleMapsApiKey="YOUR_API_KEY">
+  <GoogleMap center={location} zoom={14} mapContainerStyle={{ width: '100%', height: '400px' }}>
+    {members.map((m) => <Marker key={m.id} position={m.location} />)}
+  </GoogleMap>
+</LoadScript>

@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Copy of TRIPधारा",
+  "description": "Your intelligent travel companion for exploring India and the World. Plan itineraries, summarize trips, and discover local gems using Google Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
